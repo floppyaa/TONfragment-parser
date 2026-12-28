@@ -12,6 +12,7 @@
 
 ## Требования.
 
+Установить:
 - Python 3.10+
 - `playwright` (Chromium)
 - `httpx`
@@ -43,7 +44,7 @@ python marketapp_fragment_parser.py --only-bots --out bots.csv
 python marketapp_fragment_parser.py --debug
 ```
 
-## Аргументы командной строки.
+## Аргументы командной строки и что обозначают.
 
 | Аргумент | По умолчанию | Описание |
 | --- | --- | --- |
@@ -54,7 +55,7 @@ python marketapp_fragment_parser.py --debug
 | `--debug` | `False` | Показать окно браузера и включить лог API-запросов |
 | `--only-bots` | `False` | Записывать в CSV только юзернеймы с пометкой для ботов |
 
-## Выходные файлы
+## Готовые файлы которые у вас появятся в папке проекта
 
 - **`result.csv`** (или имя из `--out`) — таблица с колонками `username`, `can_be_used_for_bots` (`yes` / `no` / `http_<code>` / `error`) и `fragment_url`.
 - **`hits.txt`** — список найденных юзернеймов с пометкой для ботов (в формате `@username`, по одному в строке).
